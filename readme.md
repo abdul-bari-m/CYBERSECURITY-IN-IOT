@@ -46,7 +46,7 @@ Additionally, the system prints total packets detected every 10 seconds.
 
 ## Example Output
 
-![WiFi Sniffer Output](sniffer_output.png)
+![WiFi Sniffer Output](image/sniffer_output.png)
 
 The screenshot above shows:
 
@@ -92,8 +92,7 @@ It gave me deeper insight into wireless communication and device activity detect
 
 ## Author
 
-**Name:** Your Name Here
-**Project:** WiFi Packet Monitoring & Iteration Detection
-**Platform:** ESP32
+**Abdul Bari**
+IoT & Embedded Developer
 
 ---
